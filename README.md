@@ -174,4 +174,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build-installer.ps1
 
 ## 📄 License
 
-ISC License — Local-First Personal Knowledge Management & Spaced Repetition System.
+[ISC License](LICENSE) — Local-First Personal Knowledge Management & Spaced Repetition System.
